@@ -1,0 +1,66 @@
+.card {
+    width: 320px;
+    min-height: 180px;
+    background: #f5ece2; 
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #e6d4c0; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #5a3e36; 
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #4b2f2f; 
+    text-align: center;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.card_footer {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.card_botao {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #7a5241, #5a3e36); 
+    color: #fff;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+    margin-left: auto;
+}
+
+.card_botao:hover {
+    background: linear-gradient(135deg, #5a3e36, #3b2a24);
+    transform: scale(1.12);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}

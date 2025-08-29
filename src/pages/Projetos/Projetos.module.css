@@ -1,0 +1,40 @@
+.projetos {
+    max-width: 100%;
+    margin: 4rem auto;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .projetos h2 {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    color: #504d4d;
+    font-family: agrandir;
+  }
+  
+  .lista {
+    display: flex;
+    flex-wrap: wrap;
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .erro {
+    color: red;
+    font-weight: bold;
+  }
+
+  .h2{
+  font-size: 5rem;
+  color: #504d4d;
+  margin-bottom: 1rem;
+  font-family: agrandir;
+  margin-left: 1px;
+  }
